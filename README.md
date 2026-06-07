@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Kamsiyochukwu👋
 
-<!--
-**Kamsiyochukwu-Orji/kamsiyochukwu-Orji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer | React | TypeScript | Tailwind CSS
 
-Here are some ideas to get you started:
+I build responsive web applications and enjoy creating user-friendly interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React
+- Tailwind CSS
+- Git & GitHub
+
+## Projects
+### URL Shortener
+A URL shortening application built with React and Convex.
+
+### Recipe App
+A recipe discovery application with search and filtering functionality.
+
+## Todo App
+A todo app with an authentication page 
+
+## Contact
+- Email: kamsiyochukwuorji002@gmail.com
